@@ -126,3 +126,7 @@ Kod kopyalanabilir; kültür ve icraat hızı kopyalanamaz.
 
 ---
 *Bu depo açık kaynaklı bir mentalite ile hazırlanmıştır. Katkıda bulunmak için Pull Request gönderebilirsiniz.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
